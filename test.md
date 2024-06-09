@@ -8,7 +8,7 @@ Welcome to the React-Pro-Table Wiki! This documentation will guide you through t
 ---
 
 ### 2. Getting Started
-
+[testing routing system](test2)
 **Getting Started**
 
 #### Installation
